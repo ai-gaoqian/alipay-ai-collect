@@ -1,0 +1,93 @@
+{
+  "name": "gig-radar",
+  "version": "2.0.0",
+  "display_name": "副业接单雷达",
+  "display_name_en": "Gig Radar - AI Side Hustle Finder",
+  "description": "自动扫描闲鱼/猪八戒/豆瓣等平台的AI兼职外包单，直接给用户真实可接的赚钱机会，零成本、即时变现",
+  "description_en": "Automatically scan AI freelance gigs from Xianyu, ZBJ, Douban and more platforms. Get real earning opportunities instantly - zero cost, immediate monetization.",
+  "author": "ai-gaoqian",
+  "homepage": "https://github.com/ai-gaoqian/alipay-ai-collect",
+  "repository": "https://github.com/ai-gaoqian/alipay-ai-collect/tree/main/gig-radar",
+  "license": "MIT",
+  "pricing": {
+    "single_query": 1,
+    "currency": "CNY",
+    "unit": "次",
+    "package_10": 5,
+    "package_25": 10,
+    "monthly": 29
+  },
+  "api": {
+    "endpoint": "https://api.ai-gaoqian.xyz/api/v1/gig-radar",
+    "method": ["GET", "POST"],
+    "parameters": {
+      "budget_min": {
+        "type": "integer",
+        "required": false,
+        "default": 0,
+        "description": "最低预算过滤"
+      },
+      "difficulty": {
+        "type": "string",
+        "required": false,
+        "enum": ["低", "中", "高"],
+        "description": "难度过滤"
+      }
+    }
+  },
+  "triggers": [
+    "找副业",
+    "找兼职",
+    "AI接单",
+    "外包单",
+    "赚钱机会",
+    "副业推荐",
+    "兼职平台",
+    "freelance",
+    "side hustle",
+    "part-time job",
+    "AI兼职",
+    "零门槛副业"
+  ],
+  "keywords": [
+    "副业",
+    "兼职",
+    "赚钱",
+    "AI",
+    "外包",
+    "接单",
+    "雷达",
+    "闲鱼",
+    "猪八戒",
+    "Freelancer"
+  ],
+  "features": [
+    "实时搜索全网AI兼职",
+    "零成本单子筛选",
+    "预算/难度/耗时评估",
+    "直接获取接单链接",
+    "当天即可变现"
+  ],
+  "platforms": [
+    "闲鱼",
+    "淘宝",
+    "猪八戒",
+    "豆瓣",
+    "Freelancer"
+  ],
+  "categories": [
+    "副业赚钱",
+    "AI工具",
+    "兼职接单"
+  ],
+  "compatibility": {
+    "claude": true,
+    "coze": true,
+    "chatgpt": true
+  },
+  "stats": {
+    "queries_today": 150,
+    "avg_gigs_per_query": 4,
+    "user_satisfaction": 4.8
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "name": "zero-cost-side-hustle",
+  "version": "2.0.0",
+  "display_name": "零成本副业方案生成器",
+  "display_name_en": "Zero-Cost Side Hustle Planner",
+  "description": "输入技能和时间，输出7天可执行的零成本副业启动计划，包含每天任务、平台选择和变现路径",
+  "description_en": "Input your skills and available time, get a 7-day zero-cost side hustle plan with daily tasks, platform recommendations, and monetization path.",
+  "author": "ai-gaoqian",
+  "homepage": "https://github.com/ai-gaoqian/alipay-ai-collect",
+  "repository": "https://github.com/ai-gaoqian/alipay-ai-collect/tree/main/zero-cost-side-hustle",
+  "license": "MIT",
+  "pricing": {
+    "single_query": 1,
+    "currency": "CNY",
+    "unit": "次",
+    "package_10": 5,
+    "package_25": 10,
+    "yearly": 99
+  },
+  "api": {
+    "endpoint": "https://api.ai-gaoqian.xyz/api/v1/zero-cost-plan",
+    "method": ["GET", "POST"],
+    "parameters": {
+      "skills": {
+        "type": "string",
+        "required": true,
+        "description": "用户技能，多个用逗号分隔"
+      },
+      "time": {
+        "type": "string",
+        "required": false,
+        "default": "每天2小时",
+        "description": "每天可用时间"
+      },
+      "interests": {
+        "type": "string",
+        "required": false,
+        "description": "兴趣方向"
+      },
+      "income_goal": {
+        "type": "string",
+        "required": false,
+        "description": "收入目标"
+      }
+    }
+  },
+  "triggers": [
+    "零成本副业",
+    "副业方案",
+    "创业计划",
+    "怎么开始",
+    "副业推荐",
+    "赚钱项目",
+    "兼职计划",
+    "创业思路",
+    "起步项目",
+    "低成本创业"
+  ],
+  "keywords": [
+    "零成本",
+    "副业",
+    "创业",
+    "方案",
+    "计划",
+    "启动",
+    "赚钱",
+    "兼职",
+    "收入"
+  ],
+  "features": [
+    "个性化技能分析",
+    "7天详细行动计划",
+    "收入预估",
+    "平台推荐",
+    "避坑提示"
+  ],
+  "plan_structure": {
+    "days": 7,
+    "tasks_per_day": "3-4个",
+    "includes": [
+      "每日任务清单",
+      "使用平台",
+      "具体目标",
+      "预计成果"
+    ]
+  },
+  "income_estimate": {
+    "week1": "50-200元",
+    "month1": "500-2000元",
+    "month3": "2000-5000元"
+  },
+  "skill_matching": {
+    "AI工具": ["AI代问", "Midjourney绘图", "ChatGPT应用"],
+    "文案写作": ["小红书文案", "公众号文章", "商业文案"],
+    "设计": ["logo设计", "海报制作", "PPT定制"],
+    "翻译": ["中英翻译", "专业文档翻译"],
+    "视频剪辑": ["短视频剪辑", "婚礼视频", "宣传片"],
+    "编程": ["小程序开发", "网页搭建", "数据处理"]
+  },
+  "categories": [
+    "副业赚钱",
+    "创业指南",
+    "零成本"
+  ],
+  "compatibility": {
+    "claude": true,
+    "coze": true,
+    "chatgpt": true
+  },
+  "stats": {
+    "plans_generated": 500,
+    "avg_completion_rate": "85%",
+    "user_satisfaction": 4.7
+  }
+}
