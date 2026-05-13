@@ -1,0 +1,87 @@
+{
+  "name": "legal-doc-assistant",
+  "version": "1.0.0",
+  "display_name": "法律文书助手",
+  "display_name_en": "Legal Document Assistant - Contract & Agreement",
+  "description": "智能合同生成与审查工具，提供劳动合同/租赁合同/合作协议/保密协议等模板，支持条款解读、风险提示和修订建议",
+  "description_en": "Smart contract generation and review tool. Provides templates for labor contracts, rental agreements, partnership contracts, and NDAs with clause explanations and risk warnings.",
+  "author": "ai-gaoqian",
+  "homepage": "https://github.com/ai-gaoqian/alipay-ai-collect",
+  "repository": "https://github.com/ai-gaoqian/alipay-ai-collect/tree/main/legal-doc-assistant",
+  "license": "MIT",
+  "pricing": {
+    "single_query": 3,
+    "currency": "CNY",
+    "unit": "次",
+    "package_10": 15,
+    "monthly": 49
+  },
+  "api": {
+    "endpoint": "https://api.ai-gaoqian.xyz/api/v2/legal-doc",
+    "method": ["POST"],
+    "parameters": {
+      "type": {
+        "type": "string",
+        "required": true,
+        "enum": ["contract", "review", "risk", "template"],
+        "description": "操作类型：contract-生成合同, review-审查合同, risk-风险分析, template-获取模板"
+      },
+      "content": {
+        "type": "string",
+        "required": true,
+        "description": "文书内容或需求描述"
+      },
+      "doc_type": {
+        "type": "string",
+        "required": false,
+        "enum": ["labor", "rental", "partnership", "nda", "other"],
+        "description": "文档类型：labor-劳动合同, rental-租赁合同, partnership-合作协议, nda-保密协议, other-其他"
+      }
+    }
+  },
+  "triggers": [
+    "合同",
+    "法律",
+    "协议",
+    "律师",
+    "legal",
+    "劳动合同",
+    "租赁合同",
+    "风险",
+    "条款",
+    "保密协议",
+    "合作协议",
+    "起诉",
+    "纠纷",
+    "文书",
+    "法务"
+  ],
+  "keywords": [
+    "合同",
+    "法律",
+    "协议",
+    "劳动合同",
+    "租赁合同",
+    "保密协议",
+    "合作协议",
+    "风险",
+    "条款"
+  ],
+  "features": [
+    "合同模板推荐与生成",
+    "关键条款解读",
+    "风险点提示",
+    "修订建议",
+    "劳动/租赁/合作/保密协议模板"
+  ],
+  "categories": [
+    "法律",
+    "办公与效率"
+  ],
+  "disclaimer": "本工具仅供参考，不构成法律建议。如涉及重大法律事项，请咨询专业律师。",
+  "compatibility": {
+    "claude": true,
+    "coze": true,
+    "chatgpt": true
+  }
+}

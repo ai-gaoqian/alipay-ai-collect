@@ -1,0 +1,104 @@
+{
+  "name": "report-generator",
+  "version": "1.0.0",
+  "display_name": "周报月报生成器",
+  "display_name_en": "Smart Report Generator - Weekly & Monthly Reports",
+  "description": "自动汇总工作内容生成结构化报告，支持周报/月报/季报/年报多种模板，数据可视化建议，OKR对齐分析",
+  "description_en": "Automatically summarize work content into structured reports. Support weekly/monthly/quarterly/annual reports with data visualization and OKR alignment.",
+  "author": "ai-gaoqian",
+  "homepage": "https://github.com/ai-gaoqian/alipay-ai-collect",
+  "repository": "https://github.com/ai-gaoqian/alipay-ai-collect/tree/main/report-generator",
+  "license": "MIT",
+  "pricing": {
+    "single_query": 1,
+    "currency": "CNY",
+    "unit": "次",
+    "package_10": 5,
+    "monthly": 19
+  },
+  "api": {
+    "endpoint": "https://api.ai-gaoqian.xyz/api/v2/report-gen",
+    "method": ["POST"],
+    "parameters": {
+      "type": {
+        "type": "string",
+        "required": true,
+        "enum": ["week", "month", "quarter", "year"],
+        "description": "报告类型：week(月报)/month(月报)/quarter(季报)/year(年报)"
+      },
+      "content": {
+        "type": "string",
+        "required": true,
+        "description": "工作内容描述（可用自然语言输入）"
+      },
+      "style": {
+        "type": "string",
+        "required": false,
+        "enum": ["简洁", "详细", "数据驱动"],
+        "default": "简洁",
+        "description": "报告风格：简洁/详细/数据驱动"
+      },
+      "team_size": {
+        "type": "integer",
+        "required": false,
+        "description": "团队人数（影响汇报结构）"
+      }
+    }
+  },
+  "triggers": [
+    "周报",
+    "月报",
+    "工作总结",
+    "汇报",
+    "OKR",
+    "工作报告",
+    "weekly report",
+    "复盘",
+    "进度报告",
+    "年终总结",
+    "季报",
+    "述职",
+    "日报",
+    "工作汇总",
+    "绩效报告",
+    "KPI",
+    "工作回顾",
+    "年度总结"
+  ],
+  "keywords": [
+    "周报",
+    "月报",
+    "工作报告",
+    "OKR",
+    "工作总结",
+    "复盘",
+    "汇报",
+    "report",
+    "summary"
+  ],
+  "features": [
+    "多类型报告生成",
+    "自然语言输入",
+    "结构化输出",
+    "OKR对齐分析",
+    "数据可视化建议",
+    "关键成果自动提取",
+    "多风格可选",
+    "团队版支持"
+  ],
+  "categories": [
+    "办公与效率",
+    "职场工具",
+    "生产力"
+  ],
+  "compatibility": {
+    "claude": true,
+    "coze": true,
+    "chatgpt": true
+  },
+  "stats": {
+    "downloads": 8000,
+    "rating": 4.6,
+    "category_rank": 3
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "name": "xiaohongshu-viral-analyzer",
+  "version": "1.0.0",
+  "display_name": "小红书爆款分析助手",
+  "display_name_en": "Xiaohongshu Viral Analyzer",
+  "description": "深度分析小红书爆款笔记，预测热门趋势，优化标题封面，提供标签推荐，让你的笔记更容易出圈",
+  "description_en": "Deep analysis of Xiaohongshu viral notes, predict trending topics, optimize titles and covers, recommend hashtags for better engagement.",
+  "author": "ai-gaoqian",
+  "homepage": "https://github.com/ai-gaoqian/alipay-ai-collect",
+  "repository": "https://github.com/ai-gaoqian/alipay-ai-collect/tree/main/xiaohongshu-viral-analyzer",
+  "license": "MIT",
+  "pricing": {
+    "single_query": 2,
+    "currency": "CNY",
+    "unit": "次",
+    "package_10": 10,
+    "monthly": 39
+  },
+  "api": {
+    "endpoint": "https://api.ai-gaoqian.xyz/api/v2/xhs-analyze",
+    "method": ["POST"],
+    "parameters": {
+      "note_url": {
+        "type": "string",
+        "required": false,
+        "description": "笔记链接，用于分析指定爆款笔记"
+      },
+      "keyword": {
+        "type": "string",
+        "required": false,
+        "description": "关键词，用于分析该领域的爆款规律"
+      },
+      "category": {
+        "type": "string",
+        "required": false,
+        "enum": ["美妆", "穿搭", "美食", "旅行", "职场", "学习", "其他"],
+        "default": "其他",
+        "description": "内容分类"
+      }
+    }
+  },
+  "triggers": [
+    "小红书",
+    "爆款",
+    "笔记分析",
+    "种草",
+    "博主",
+    "xhs",
+    "xiaohongshu",
+    "笔记优化",
+    "标题优化",
+    "标签推荐",
+    "小红书运营",
+    "涨粉",
+    "爆款笔记",
+    "内容分析",
+    "热门话题",
+    "封面设计",
+    "种草文案",
+    "博主工具"
+  ],
+  "keywords": [
+    "小红书",
+    "爆款",
+    "笔记",
+    "种草",
+    "运营",
+    "涨粉",
+    "xhs",
+    "xiaohongshu",
+    "viral",
+    "hashtag"
+  ],
+  "features": [
+    "爆款笔记结构分析",
+    "热门话题趋势预测",
+    "标题与封面A/B测试建议",
+    "标签优化推荐",
+    "竞品笔记对比分析",
+    "互动率提升建议",
+    "发布时间推荐",
+    "内容差异化建议"
+  ],
+  "categories": [
+    "自媒体运营",
+    "内容创作",
+    "社交媒体"
+  ],
+  "compatibility": {
+    "claude": true,
+    "coze": true,
+    "chatgpt": true
+  },
+  "stats": {
+    "downloads": 5000,
+    "rating": 4.7,
+    "category_rank": 1
+  }
+}

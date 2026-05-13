@@ -1,0 +1,95 @@
+{
+  "name": "short-video-script-generator",
+  "version": "1.0.0",
+  "display_name": "短视频脚本生成器",
+  "display_name_en": "Short Video Script Generator",
+  "description": "输入主题自动生成完整短视频脚本，包含分镜画面描述、字幕文案、AI生图/生视频提示词，一键搞定抖音/B站/视频号/快手各平台内容",
+  "description_en": "Automatically generate complete short video scripts with storyboard descriptions, captions, and AI image/video prompts. Perfect for Douyin, Bilibili, WeChat Channels and Kuaishou.",
+  "author": "ai-gaoqian",
+  "homepage": "https://github.com/ai-gaoqian/alipay-ai-collect",
+  "repository": "https://github.com/ai-gaoqian/alipay-ai-collect/tree/main/short-video-script-generator",
+  "license": "MIT",
+  "pricing": {
+    "single_query": 2,
+    "currency": "CNY",
+    "unit": "次",
+    "package_10": 10,
+    "monthly": 29
+  },
+  "api": {
+    "endpoint": "https://api.ai-gaoqian.xyz/api/v2/video-script",
+    "method": ["POST"],
+    "parameters": {
+      "topic": {
+        "type": "string",
+        "required": true,
+        "description": "视频主题/标题"
+      },
+      "platform": {
+        "type": "string",
+        "required": false,
+        "default": "douyin",
+        "enum": ["douyin", "bilibili", "shipinhao", "kuaishou"],
+        "description": "目标平台：douyin抖音/bilibili/B站/shipinhao视频号/kuaishou快手"
+      },
+      "duration": {
+        "type": "string",
+        "required": false,
+        "default": "60s",
+        "enum": ["15s", "30s", "60s", "3min"],
+        "description": "视频时长"
+      },
+      "style": {
+        "type": "string",
+        "required": false,
+        "enum": ["搞笑", "知识", "情感", "种草", "剧情"],
+        "description": "内容风格"
+      }
+    }
+  },
+  "triggers": [
+    "短视频",
+    "脚本",
+    "抖音",
+    "B站",
+    "视频号",
+    "script",
+    "分镜",
+    "口播",
+    "短视频文案",
+    "视频脚本",
+    "抖音脚本",
+    "小红书视频",
+    "短视频拍摄",
+    "视频创作"
+  ],
+  "keywords": [
+    "短视频",
+    "脚本生成",
+    "分镜",
+    "口播文案",
+    "AI提示词",
+    "抖音脚本",
+    "B站脚本",
+    "视频创作",
+    "AI生图"
+  ],
+  "features": [
+    "完整脚本生成",
+    "分镜画面描述",
+    "字幕文案输出",
+    "AI生图提示词",
+    "AI生视频提示词",
+    "多平台风格适配"
+  ],
+  "categories": [
+    "自媒体",
+    "创意设计",
+    "效率工具"
+  ],
+  "compatibility": {
+    "claude": true,
+    "coze": true,
+    "chatgpt": true
+  }
+}

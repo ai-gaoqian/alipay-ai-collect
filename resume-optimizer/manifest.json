@@ -1,0 +1,102 @@
+{
+  "name": "resume-optimizer",
+  "version": "1.0.0",
+  "display_name": "简历智能优化器",
+  "display_name_en": "Resume Optimizer - AI-Powered CV Enhancement",
+  "description": "JD关键词提取与匹配度分析、ATS友好度检测、量化成果表达建议、多版本简历生成、面试准备建议",
+  "description_en": "Extract JD keywords and analyze match rate, ATS-friendly detection, quantify achievements, generate multiple resume versions, interview prep suggestions.",
+  "author": "ai-gaoqian",
+  "homepage": "https://github.com/ai-gaoqian/alipay-ai-collect",
+  "repository": "https://github.com/ai-gaoqian/alipay-ai-collect/tree/main/resume-optimizer",
+  "license": "MIT",
+  "pricing": {
+    "single_query": 2,
+    "currency": "CNY",
+    "unit": "次",
+    "package_10": 10,
+    "monthly": 29
+  },
+  "api": {
+    "endpoint": "https://api.ai-gaoqian.xyz/api/v2/resume-optimize",
+    "method": ["POST"],
+    "parameters": {
+      "resume": {
+        "type": "string",
+        "required": true,
+        "description": "简历内容（支持文本或Markdown格式）"
+      },
+      "jd": {
+        "type": "string",
+        "required": false,
+        "description": "目标岗位JD（用于匹配度分析）"
+      },
+      "target_role": {
+        "type": "string",
+        "required": false,
+        "description": "目标职位名称"
+      },
+      "industry": {
+        "type": "string",
+        "required": false,
+        "description": "目标行业"
+      }
+    }
+  },
+  "triggers": [
+    "简历",
+    "求职",
+    "面试",
+    "CV",
+    "resume",
+    "优化简历",
+    "ATS",
+    "求职信",
+    "内推",
+    "转行",
+    "JD匹配",
+    "简历修改",
+    "简历优化",
+    "岗位匹配",
+    "面试准备",
+    "offer",
+    "跳槽",
+    "找工作"
+  ],
+  "keywords": [
+    "简历",
+    "求职",
+    "面试",
+    "ATS",
+    "JD",
+    "优化",
+    "resume",
+    "job",
+    "interview",
+    "career"
+  ],
+  "features": [
+    "JD关键词提取与匹配度分析",
+    "ATS友好度检测",
+    "量化成果表达建议",
+    "多版本简历生成",
+    "面试准备建议",
+    "简历结构优化",
+    "技能关键词增强",
+    "亮点突出建议"
+  ],
+  "categories": [
+    "求职职场",
+    "效率工具",
+    "职业发展"
+  ],
+  "compatibility": {
+    "claude": true,
+    "coze": true,
+    "chatgpt": true
+  },
+  "stats": {
+    "downloads": 6000,
+    "rating": 4.7,
+    "category_rank": 2
+  }
+}

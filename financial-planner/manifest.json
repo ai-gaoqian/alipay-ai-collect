@@ -1,0 +1,98 @@
+{
+  "name": "financial-planner",
+  "version": "1.0.0",
+  "display_name": "理财规划助手",
+  "display_name_en": "Financial Planner - Smart Money Management",
+  "description": "智能财务管理工具，提供收支分析、预算建议、资产配置、定投策略和财务目标追踪，帮助实现财富稳健增长",
+  "description_en": "Smart financial management tool. Provide income/expense analysis, budget suggestions, asset allocation, investment strategies, and financial goal tracking.",
+  "author": "ai-gaoqian",
+  "homepage": "https://github.com/ai-gaoqian/alipay-ai-collect",
+  "repository": "https://github.com/ai-gaoqian/alipay-ai-collect/tree/main/financial-planner",
+  "license": "MIT",
+  "pricing": {
+    "single_query": 1,
+    "currency": "CNY",
+    "unit": "次",
+    "package_10": 5,
+    "monthly": 19
+  },
+  "api": {
+    "endpoint": "https://api.ai-gaoqian.xyz/api/v2/financial-plan",
+    "method": ["POST"],
+    "parameters": {
+      "action": {
+        "type": "string",
+        "required": true,
+        "enum": ["budget", "allocate", "track"],
+        "description": "操作类型：budget-收支预算, allocate-资产配置, track-目标追踪"
+      },
+      "income": {
+        "type": "integer",
+        "required": false,
+        "description": "月收入（元）"
+      },
+      "expenses": {
+        "type": "string",
+        "required": false,
+        "description": "月支出JSON（如：{\"房租\":2000,\"餐饮\":1500,\"交通\":500}）"
+      },
+      "risk_tolerance": {
+        "type": "string",
+        "required": false,
+        "enum": ["保守", "稳健", "积极"],
+        "default": "稳健",
+        "description": "风险偏好：保守/稳健/积极"
+      },
+      "goal": {
+        "type": "string",
+        "required": false,
+        "description": "理财目标（如：买房、养老、子女教育）"
+      }
+    }
+  },
+  "triggers": [
+    "理财",
+    "投资",
+    "基金",
+    "股票",
+    "资产配置",
+    "financial",
+    "定投",
+    "预算",
+    "储蓄",
+    "财务规划",
+    "省钱",
+    "存钱",
+    "复利",
+    "通货膨胀"
+  ],
+  "keywords": [
+    "理财",
+    "投资",
+    "基金",
+    "股票",
+    "定投",
+    "预算",
+    "储蓄",
+    "资产配置",
+    "财务",
+    "规划"
+  ],
+  "features": [
+    "收支分析与预算建议",
+    "资产配置方案",
+    "基金/股票基本面速查",
+    "定投策略建议",
+    "财务目标追踪"
+  ],
+  "categories": [
+    "金融",
+    "效率工具"
+  ],
+  "disclaimer": "本工具仅供参考，不构成投资建议。投资有风险，入市需谨慎。",
+  "compatibility": {
+    "claude": true,
+    "coze": true,
+    "chatgpt": true
+  }
+}

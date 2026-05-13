@@ -1,0 +1,100 @@
+{
+  "name": "humanize-ai-content",
+  "version": "1.0.0",
+  "display_name": "AI内容去味器",
+  "display_name_en": "Humanize AI Content - Remove AI Tone",
+  "description": "AI内容去味器，自动检测AI生成概率并智能润色，去除机器感保留原意，同时提供多种风格选项让内容更自然",
+  "description_en": "Detect AI-generated content probability and intelligently polish text to remove mechanical tone while preserving meaning. Multiple style options available.",
+  "author": "ai-gaoqian",
+  "homepage": "https://github.com/ai-gaoqian/alipay-ai-collect",
+  "repository": "https://github.com/ai-gaoqian/alipay-ai-collect/tree/main/humanize-ai-content",
+  "license": "MIT",
+  "pricing": {
+    "single_query": 1,
+    "currency": "CNY",
+    "unit": "次",
+    "package_10": 5,
+    "monthly": 19
+  },
+  "api": {
+    "endpoint": "https://api.ai-gaoqian.xyz/api/v2/humanize",
+    "method": ["POST"],
+    "parameters": {
+      "text": {
+        "type": "string",
+        "required": true,
+        "description": "要处理的文本内容"
+      },
+      "style": {
+        "type": "string",
+        "required": false,
+        "enum": ["casual", "professional", "lively"],
+        "default": "casual",
+        "description": "风格：casual(口语化)/professional(专业)/lively(活泼)"
+      },
+      "strength": {
+        "type": "integer",
+        "required": false,
+        "default": 3,
+        "min": 1,
+        "max": 5,
+        "description": "去味强度1-5，数字越大改动越多"
+      }
+    }
+  },
+  "triggers": [
+    "去AI味",
+    "AI检测",
+    "内容润色",
+    "去机器感",
+    "人工润色",
+    "humanize",
+    "AI detector",
+    "内容改写",
+    "去味",
+    "降AI率",
+    "AI味道",
+    "机器写的",
+    "AI味太重",
+    "润色",
+    "自然一点",
+    "去除AI痕迹",
+    "文章去味",
+    "文字优化"
+  ],
+  "keywords": [
+    "AI检测",
+    "去味器",
+    "内容润色",
+    "文本优化",
+    "降AI率",
+    "humanize",
+    "AI detector",
+    "文章改写",
+    "自然语言"
+  ],
+  "features": [
+    "AI生成概率检测",
+    "智能润色去除机器感",
+    "保留原文核心意思",
+    "三种风格可选",
+    "去味强度自由调节",
+    "支持中英文内容",
+    "批量处理能力"
+  ],
+  "categories": [
+    "办公与效率",
+    "写作助手",
+    "AI工具"
+  ],
+  "compatibility": {
+    "claude": true,
+    "coze": true,
+    "chatgpt": true
+  },
+  "stats": {
+    "downloads": 17700,
+    "rating": 4.8,
+    "category_rank": 1
+  }
+}

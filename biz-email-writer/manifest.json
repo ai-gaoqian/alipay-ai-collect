@@ -1,0 +1,93 @@
+{
+  "name": "biz-email-writer",
+  "version": "1.0.0",
+  "display_name": "外贸邮件助手",
+  "display_name_en": "Business Email Writer - International Trade",
+  "description": "专业外贸邮件生成工具，支持询盘回复、报价单文案、跟进邮件序列，多语言输出（英/日/韩/德/法/西），轻松搞定跨境商务沟通",
+  "description_en": "Professional business email generator for international trade. Support inquiry replies, quotations, follow-up sequences in multiple languages (EN/JP/KR/DE/FR/ES).",
+  "author": "ai-gaoqian",
+  "homepage": "https://github.com/ai-gaoqian/alipay-ai-collect",
+  "repository": "https://github.com/ai-gaoqian/alipay-ai-collect/tree/main/biz-email-writer",
+  "license": "MIT",
+  "pricing": {
+    "single_query": 1,
+    "currency": "CNY",
+    "unit": "次",
+    "package_10": 5,
+    "monthly": 19
+  },
+  "api": {
+    "endpoint": "https://api.ai-gaoqian.xyz/api/v2/biz-email",
+    "method": ["POST"],
+    "parameters": {
+      "type": {
+        "type": "string",
+        "required": true,
+        "enum": ["inquiry", "reply", "quotation", "follow-up", "thank-you"],
+        "description": "邮件类型：inquiry询盘/reply询盘回复/quotation报价/follow-up跟进/thank-you感谢"
+      },
+      "context": {
+        "type": "string",
+        "required": true,
+        "description": "邮件背景描述（产品信息、客户需求等）"
+      },
+      "language": {
+        "type": "string",
+        "required": false,
+        "default": "en",
+        "enum": ["en", "ja", "ko", "de", "fr", "es", "zh"],
+        "description": "目标语言：en英语/ja日语/ko韩语/de德语/fr法语/es西班牙语/zh中文"
+      },
+      "tone": {
+        "type": "string",
+        "required": false,
+        "default": "formal",
+        "enum": ["formal", "friendly", "persuasive"],
+        "description": "语气风格：formal正式/friendly友好/persuasive说服"
+      }
+    }
+  },
+  "triggers": [
+    "外贸邮件",
+    "商务邮件",
+    "询盘",
+    "报价",
+    "business email",
+    "外贸开发信",
+    "客户跟进",
+    "inquiry",
+    "跨境",
+    "进出口",
+    "邮件模板",
+    "外贸英语",
+    "客户开发"
+  ],
+  "keywords": [
+    "外贸",
+    "邮件",
+    "商务",
+    "询盘",
+    "报价",
+    "外贸英语",
+    "跨境电商",
+    "客户开发",
+    "跟进邮件"
+  ],
+  "features": [
+    "多类型邮件生成",
+    "多语言支持",
+    "专业语气把控",
+    "邮件模板库",
+    "跟进序列生成",
+    "报价单文案"
+  ],
+  "categories": [
+    "办公与效率",
+    "效率工具"
+  ],
+  "compatibility": {
+    "claude": true,
+    "coze": true,
+    "chatgpt": true
+  }
+}

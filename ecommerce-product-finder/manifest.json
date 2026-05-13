@@ -1,0 +1,94 @@
+{
+  "name": "ecommerce-product-finder",
+  "version": "1.0.0",
+  "display_name": "电商选品顾问",
+  "display_name_en": "E-commerce Product Finder - Smart Selection",
+  "description": "面向淘宝/拼多多/1688/亚马逊卖家的智能选品助手，通过大数据分析热销趋势、挖掘蓝海品类、计算利润空间",
+  "description_en": "Smart product selection assistant for Taobao/Pinduoduo/1688/Amazon sellers. Analyze trends, discover blue ocean categories, and calculate profit margins.",
+  "author": "ai-gaoqian",
+  "homepage": "https://github.com/ai-gaoqian/alipay-ai-collect",
+  "repository": "https://github.com/ai-gaoqian/alipay-ai-collect/tree/main/ecommerce-product-finder",
+  "license": "MIT",
+  "pricing": {
+    "single_query": 2,
+    "currency": "CNY",
+    "unit": "次",
+    "package_10": 10,
+    "monthly": 39
+  },
+  "api": {
+    "endpoint": "https://api.ai-gaoqian.xyz/api/v2/ecom-select",
+    "method": ["POST"],
+    "parameters": {
+      "category": {
+        "type": "string",
+        "required": false,
+        "description": "品类名称"
+      },
+      "platform": {
+        "type": "string",
+        "required": false,
+        "enum": ["taobao", "pdd", "1688", "amazon"],
+        "default": "taobao",
+        "description": "目标平台"
+      },
+      "budget": {
+        "type": "string",
+        "required": false,
+        "description": "预算范围（如：5000-10000元）"
+      },
+      "mode": {
+        "type": "string",
+        "required": false,
+        "enum": ["trending", "blue-ocean", "profit"],
+        "default": "trending",
+        "description": "选品模式：trending-热销趋势, blue-ocean-蓝海品类, profit-高利润"
+      }
+    }
+  },
+  "triggers": [
+    "选品",
+    "电商",
+    "淘宝",
+    "拼多多",
+    "1688",
+    "ecommerce",
+    "蓝海",
+    "利润",
+    "热销",
+    "爆品",
+    "开店",
+    "亚马逊",
+    "货源",
+    "供应链",
+    "选品工具"
+  ],
+  "keywords": [
+    "电商",
+    "选品",
+    "淘宝",
+    "拼多多",
+    "1688",
+    "亚马逊",
+    "蓝海",
+    "利润",
+    "热销",
+    "爆款"
+  ],
+  "features": [
+    "热销品类趋势分析",
+    "竞品定价与利润计算",
+    "蓝海品类挖掘",
+    "供应链建议",
+    "多平台数据对比"
+  ],
+  "categories": [
+    "电商运营",
+    "数据分析"
+  ],
+  "compatibility": {
+    "claude": true,
+    "coze": true,
+    "chatgpt": true
+  }
+}

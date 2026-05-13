@@ -1,0 +1,91 @@
+{
+  "name": "meeting-minutes-pro",
+  "version": "1.0.0",
+  "display_name": "智能会议纪要助手",
+  "display_name_en": "Meeting Minutes Pro - Smart Meeting Assistant",
+  "description": "自动提取会议关键决策、生成待办事项清单、责任人与截止日期标注，支持飞书/钉钉/企业微信格式导出，让会议纪要不再繁琐",
+  "description_en": "Automatically extract key decisions, generate to-do lists with assignees and deadlines. Export to Feishu/DingTalk/WeCom formats. Simplify your meeting notes.",
+  "author": "ai-gaoqian",
+  "homepage": "https://github.com/ai-gaoqian/alipay-ai-collect",
+  "repository": "https://github.com/ai-gaoqian/alipay-ai-collect/tree/main/meeting-minutes-pro",
+  "license": "MIT",
+  "pricing": {
+    "single_query": 1,
+    "currency": "CNY",
+    "unit": "次",
+    "package_10": 5,
+    "monthly": 19
+  },
+  "api": {
+    "endpoint": "https://api.ai-gaoqian.xyz/api/v2/meeting-minutes",
+    "method": ["POST"],
+    "parameters": {
+      "content": {
+        "type": "string",
+        "required": true,
+        "description": "会议内容（录音转文字/手动输入）"
+      },
+      "format": {
+        "type": "string",
+        "required": false,
+        "default": "standard",
+        "enum": ["standard", "action-items", "decision-only"],
+        "description": "输出格式：standard标准版/action-items待办版/decision-only仅决策"
+      },
+      "participants": {
+        "type": "array",
+        "required": false,
+        "description": "参会人员列表"
+      },
+      "export_format": {
+        "type": "string",
+        "required": false,
+        "enum": ["markdown", "feishu", "dingtalk", "wecom"],
+        "description": "导出格式"
+      }
+    }
+  },
+  "triggers": [
+    "会议纪要",
+    "会议记录",
+    "待办",
+    "纪要",
+    "meeting minutes",
+    "action items",
+    "会议总结",
+    "决策记录",
+    "会后跟进",
+    "会议助手",
+    "会议记录整理",
+    "会议摘要"
+  ],
+  "keywords": [
+    "会议",
+    "纪要",
+    "待办",
+    "决策",
+    "跟进",
+    "任务分配",
+    "截止日期",
+    "飞书",
+    "钉钉",
+    "企业微信"
+  ],
+  "features": [
+    "关键决策自动提取",
+    "待办事项清单生成",
+    "责任人标注",
+    "截止日期识别",
+    "多格式导出",
+    "会议摘要生成"
+  ],
+  "categories": [
+    "办公与效率",
+    "效率工具"
+  ],
+  "compatibility": {
+    "claude": true,
+    "coze": true,
+    "chatgpt": true
+  }
+}

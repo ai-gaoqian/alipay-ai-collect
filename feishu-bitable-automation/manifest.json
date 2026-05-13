@@ -1,0 +1,100 @@
+{
+  "name": "feishu-bitable-automation",
+  "version": "1.0.0",
+  "display_name": "飞书多维表格自动化专家",
+  "display_name_en": "Feishu Bitable Automation Expert",
+  "description": "飞书多维表格自动化处理工具，支持数据导入导出、定时同步、格式清洗、工作流触发、表间关联与公式生成，让飞书表格处理更智能",
+  "description_en": "Feishu Bitable automation tool. Support data import/export, scheduled sync, format cleaning, workflow triggers, cross-table relations and formula generation.",
+  "author": "ai-gaoqian",
+  "homepage": "https://github.com/ai-gaoqian/alipay-ai-collect",
+  "repository": "https://github.com/ai-gaoqian/alipay-ai-collect/tree/main/feishu-bitable-automation",
+  "license": "MIT",
+  "pricing": {
+    "single_query": 2,
+    "currency": "CNY",
+    "unit": "次",
+    "package_10": 10,
+    "monthly": 39
+  },
+  "api": {
+    "endpoint": "https://api.ai-gaoqian.xyz/api/v2/feishu-bitable",
+    "method": ["POST"],
+    "parameters": {
+      "action": {
+        "type": "string",
+        "required": true,
+        "enum": ["import", "export", "sync", "clean", "workflow", "formula"],
+        "description": "操作类型：import导入/export导出/sync同步/clean清洗/workflow工作流/formula公式生成"
+      },
+      "app_token": {
+        "type": "string",
+        "required": true,
+        "description": "飞书多维表格的app_token"
+      },
+      "table_id": {
+        "type": "string",
+        "required": false,
+        "description": "数据表的table_id"
+      },
+      "config": {
+        "type": "object",
+        "required": false,
+        "description": "具体操作配置（JSON格式）"
+      },
+      "source_data": {
+        "type": "string",
+        "required": false,
+        "description": "导入数据源（JSON/CSV格式）"
+      },
+      "schedule": {
+        "type": "object",
+        "required": false,
+        "description": "定时任务配置"
+      }
+    }
+  },
+  "triggers": [
+    "飞书",
+    "多维表格",
+    "bitable",
+    "自动化",
+    "数据同步",
+    "表格",
+    "feishu",
+    "数据导入",
+    "工作流",
+    "数据清洗",
+    "飞书自动化",
+    "表格公式"
+  ],
+  "keywords": [
+    "飞书",
+    "多维表格",
+    "bitable",
+    "自动化",
+    "数据同步",
+    "数据导入",
+    "数据导出",
+    "工作流",
+    "公式"
+  ],
+  "features": [
+    "多数据源导入",
+    "多格式导出",
+    "定时自动同步",
+    "数据格式清洗",
+    "自动化工作流",
+    "表间关联配置",
+    "公式生成辅助"
+  ],
+  "categories": [
+    "办公与效率",
+    "效率工具",
+    "开发辅助"
+  ],
+  "compatibility": {
+    "claude": true,
+    "coze": true,
+    "chatgpt": true
+  }
+}

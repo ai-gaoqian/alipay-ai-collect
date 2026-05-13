@@ -1,0 +1,107 @@
+{
+  "name": "wechat-article-master",
+  "version": "1.0.0",
+  "display_name": "公众号爆款写作助手",
+  "display_name_en": "WeChat Article Master - Viral Content Creator",
+  "description": "热点选题推荐、爆款结构模板、自动生成1500-3000字长文、配图建议与封面设计提示、标题A/B测试",
+  "description_en": "Trending topic recommendations, viral article templates, auto-generate 1500-3000 word articles, image suggestions, headline A/B testing.",
+  "author": "ai-gaoqian",
+  "homepage": "https://github.com/ai-gaoqian/alipay-ai-collect",
+  "repository": "https://github.com/ai-gaoqian/alipay-ai-collect/tree/main/wechat-article-master",
+  "license": "MIT",
+  "pricing": {
+    "single_query": 2,
+    "currency": "CNY",
+    "unit": "次",
+    "package_10": 10,
+    "monthly": 39
+  },
+  "api": {
+    "endpoint": "https://api.ai-gaoqian.xyz/api/v2/wechat-article",
+    "method": ["POST"],
+    "parameters": {
+      "topic": {
+        "type": "string",
+        "required": true,
+        "description": "文章主题/选题"
+      },
+      "style": {
+        "type": "string",
+        "required": false,
+        "enum": ["干货", "故事", "观点", "盘点"],
+        "default": "干货",
+        "description": "文章风格：干货/故事/观点/盘点"
+      },
+      "length": {
+        "type": "integer",
+        "required": false,
+        "enum": [1500, 2000, 3000],
+        "default": 2000,
+        "description": "文章字数"
+      },
+      "include_seo": {
+        "type": "boolean",
+        "required": false,
+        "default": false,
+        "description": "是否包含SEO优化"
+      }
+    }
+  },
+  "triggers": [
+    "公众号",
+    "微信文章",
+    "爆款",
+    "10万+",
+    "推文",
+    "wechat article",
+    "选题",
+    "新媒体",
+    "公众号运营",
+    "涨粉",
+    "文章写作",
+    "爆款文案",
+    "标题党",
+    "内容创作",
+    "自媒体",
+    "写作助手",
+    "软文",
+    "营销文案"
+  ],
+  "keywords": [
+    "公众号",
+    "爆款",
+    "写作",
+    "新媒体",
+    "涨粉",
+    "10万+",
+    "wechat",
+    "article",
+    "viral",
+    "content"
+  ],
+  "features": [
+    "热点选题推荐",
+    "爆款结构模板",
+    "自动生成完整文章",
+    "配图建议",
+    "封面设计提示",
+    "标题A/B测试",
+    "SEO关键词优化",
+    "多风格切换"
+  ],
+  "categories": [
+    "内容创作",
+    "自媒体运营",
+    "写作助手"
+  ],
+  "compatibility": {
+    "claude": true,
+    "coze": true,
+    "chatgpt": true
+  },
+  "stats": {
+    "downloads": 4500,
+    "rating": 4.6,
+    "category_rank": 4
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "name": "competitor-radar",
+  "version": "1.0.0",
+  "display_name": "竞品监控雷达",
+  "display_name_en": "Competitor Radar - Market Intelligence",
+  "description": "实时追踪竞品动态，自动监控价格/功能/营销变化，进行用户评价情感分析，生成SWOT分析和周报，让竞品监控变得简单高效",
+  "description_en": "Real-time competitor monitoring covering pricing, features, and marketing changes. Sentiment analysis on user reviews. SWOT analysis and weekly reports generation.",
+  "author": "ai-gaoqian",
+  "homepage": "https://github.com/ai-gaoqian/alipay-ai-collect",
+  "repository": "https://github.com/ai-gaoqian/alipay-ai-collect/tree/main/competitor-radar",
+  "license": "MIT",
+  "pricing": {
+    "single_query": 2,
+    "currency": "CNY",
+    "unit": "次",
+    "package_10": 10,
+    "monthly": 39
+  },
+  "api": {
+    "endpoint": "https://api.ai-gaoqian.xyz/api/v2/competitor-radar",
+    "method": ["POST"],
+    "parameters": {
+      "company": {
+        "type": "string",
+        "required": true,
+        "description": "竞品公司/产品名称"
+      },
+      "aspect": {
+        "type": "string",
+        "required": false,
+        "default": "all",
+        "enum": ["pricing", "features", "marketing", "all"],
+        "description": "监控维度：pricing价格/features功能/marketing营销/all全部"
+      },
+      "industry": {
+        "type": "string",
+        "required": false,
+        "description": "行业分类（用于更精准分析）"
+      },
+      "include_swot": {
+        "type": "boolean",
+        "required": false,
+        "default": true,
+        "description": "是否包含SWOT分析"
+      },
+      "report_type": {
+        "type": "string",
+        "required": false,
+        "enum": ["snapshot", "weekly"],
+        "default": "snapshot",
+        "description": "报告类型：snapshot即时快照/weekly周报"
+      }
+    }
+  },
+  "triggers": [
+    "竞品",
+    "竞品分析",
+    "市场分析",
+    "SWOT",
+    "竞争对手",
+    "competitor",
+    "市场监控",
+    "行业分析",
+    "竞品追踪",
+    "产品分析",
+    "竞品动态",
+    "竞争对手监控"
+  ],
+  "keywords": [
+    "竞品",
+    "市场分析",
+    "SWOT",
+    "竞争对手",
+    "市场监控",
+    "行业分析",
+    "产品对比",
+    "竞争策略"
+  ],
+  "features": [
+    "竞品动态实时追踪",
+    "价格变化监控提醒",
+    "功能更新跟踪",
+    "营销活动监控",
+    "用户评价情感分析",
+    "SWOT分析自动生成",
+    "周报自动生成"
+  ],
+  "categories": [
+    "数据分析",
+    "办公与效率",
+    "效率工具"
+  ],
+  "compatibility": {
+    "claude": true,
+    "coze": true,
+    "chatgpt": true
+  }
+}

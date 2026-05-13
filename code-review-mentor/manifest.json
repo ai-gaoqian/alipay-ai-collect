@@ -1,0 +1,92 @@
+{
+  "name": "code-review-mentor",
+  "version": "1.0.0",
+  "display_name": "代码审查导师",
+  "display_name_en": "Code Review Mentor - Smart Code Analysis",
+  "description": "智能代码分析助手，提供代码质量评估、最佳实践建议、安全漏洞检测、性能优化方案和学习资源推荐",
+  "description_en": "Smart code analysis assistant. Provide code quality assessment, best practice suggestions, security vulnerability detection, performance optimization, and learning resources.",
+  "author": "ai-gaoqian",
+  "homepage": "https://github.com/ai-gaoqian/alipay-ai-collect",
+  "repository": "https://github.com/ai-gaoqian/alipay-ai-collect/tree/main/code-review-mentor",
+  "license": "MIT",
+  "pricing": {
+    "single_query": 1,
+    "currency": "CNY",
+    "unit": "次",
+    "package_10": 5,
+    "monthly": 19
+  },
+  "api": {
+    "endpoint": "https://api.ai-gaoqian.xyz/api/v2/code-review",
+    "method": ["POST"],
+    "parameters": {
+      "code": {
+        "type": "string",
+        "required": true,
+        "description": "代码内容"
+      },
+      "language": {
+        "type": "string",
+        "required": false,
+        "description": "编程语言（如：python, javascript, java, go等）"
+      },
+      "focus": {
+        "type": "string",
+        "required": false,
+        "enum": ["quality", "security", "performance", "all"],
+        "default": "all",
+        "description": "关注点：quality-代码质量, security-安全, performance-性能, all-全部"
+      },
+      "level": {
+        "type": "string",
+        "required": false,
+        "enum": ["beginner", "intermediate", "advanced"],
+        "default": "beginner",
+        "description": "开发者水平：beginner-初学者, intermediate-中级, advanced-高级"
+      }
+    }
+  },
+  "triggers": [
+    "代码审查",
+    "code review",
+    "代码质量",
+    "安全漏洞",
+    "编程",
+    "代码优化",
+    "bug",
+    "最佳实践",
+    "代码规范",
+    "重构",
+    "写代码",
+    "代码学习",
+    "程序"
+  ],
+  "keywords": [
+    "代码",
+    "编程",
+    "审查",
+    "质量",
+    "安全",
+    "性能",
+    "优化",
+    "bug",
+    "规范",
+    "重构"
+  ],
+  "features": [
+    "代码质量评估",
+    "最佳实践建议",
+    "安全漏洞提示",
+    "性能优化建议",
+    "学习资源推荐"
+  ],
+  "categories": [
+    "开发辅助",
+    "效率工具"
+  ],
+  "compatibility": {
+    "claude": true,
+    "coze": true,
+    "chatgpt": true
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "name": "study-buddy",
+  "version": "1.0.0",
+  "display_name": "考试复习伴侣",
+  "display_name_en": "Study Buddy - Smart Exam Preparation",
+  "description": "基于艾宾浩斯记忆曲线的智能学习助手，科学制定复习计划、高效管理错题本、精准把握学习进度",
+  "description_en": "Smart study assistant based on Ebbinghaus forgetting curve. Generate scientific review plans, manage wrong questions efficiently, and track learning progress accurately.",
+  "author": "ai-gaoqian",
+  "homepage": "https://github.com/ai-gaoqian/alipay-ai-collect",
+  "repository": "https://github.com/ai-gaoqian/alipay-ai-collect/tree/main/study-buddy",
+  "license": "MIT",
+  "pricing": {
+    "single_query": 1,
+    "currency": "CNY",
+    "unit": "次",
+    "package_10": 5,
+    "monthly": 19
+  },
+  "api": {
+    "endpoint": "https://api.ai-gaoqian.xyz/api/v2/study-buddy",
+    "method": ["POST"],
+    "parameters": {
+      "action": {
+        "type": "string",
+        "required": true,
+        "enum": ["plan", "quiz", "review", "progress"],
+        "description": "操作类型：plan-复习计划, quiz-知识点抽查, review-错题复习, progress-进度追踪"
+      },
+      "subject": {
+        "type": "string",
+        "required": true,
+        "description": "科目名称"
+      },
+      "exam_date": {
+        "type": "string",
+        "required": false,
+        "description": "考试日期（YYYY-MM-DD格式）"
+      },
+      "materials": {
+        "type": "string",
+        "required": false,
+        "description": "学习材料内容"
+      }
+    }
+  },
+  "triggers": [
+    "复习",
+    "考试",
+    "学习",
+    "错题",
+    "记忆",
+    "study",
+    "exam",
+    "备考",
+    "刷题",
+    "考公考研",
+    "期末",
+    "考证",
+    "高考",
+    "艾宾浩斯",
+    "背诵"
+  ],
+  "keywords": [
+    "考试",
+    "复习",
+    "学习",
+    "记忆",
+    "错题本",
+    "艾宾浩斯",
+    "备考",
+    "刷题",
+    "知识点",
+    "自测"
+  ],
+  "features": [
+    "艾宾浩斯记忆曲线复习计划",
+    "错题本智能管理",
+    "知识点随机抽查",
+    "考试大纲拆解",
+    "学习进度追踪"
+  ],
+  "categories": [
+    "学习教育",
+    "效率工具"
+  ],
+  "compatibility": {
+    "claude": true,
+    "coze": true,
+    "chatgpt": true
+  }
+}
